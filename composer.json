@@ -1,0 +1,18 @@
+{
+    "name": "sunnysideup/easy-coding-standards",
+    "description": "This tool is no longer public. If you like to find out more then please contact us: www.sunnysideup.co.nz.",
+    "type": "library",
+    "homepage": "https://github.com/sunnysideup/easy-coding-standards-note",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Sunny Side Up",
+            "homepage": "https://www.sunnysideup.co.nz"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/sunnysideup/easy-coding-standards-note/issues",
+        "source": "https://github.com/sunnysideup/easy-coding-standards-note"
+    },
+    "require": {}
+}
